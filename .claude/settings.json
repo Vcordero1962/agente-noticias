@@ -1,0 +1,24 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "P=python3; $P -c \"\" >/dev/null 2>&1 || P=python; $P \"$CLAUDE_PROJECT_DIR/tools/gobernanza/candado_ubuntu.py\""
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "P=python3; $P -c \"\" >/dev/null 2>&1 || P=python; $P \"$CLAUDE_PROJECT_DIR/tools/gobernanza/candado_ubuntu.py\""
+          }
+        ]
+      }
+    ]
+  }
+}
